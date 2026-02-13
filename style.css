@@ -1,0 +1,28 @@
+body {
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+#colorBox {
+    width: 200px;
+    height: 200px;
+    border: 2px solid black;
+    margin: 0 auto;
+}
+
+#colorCode {
+    font-size: 20px;
+}
+
+#copyButton {
+    width: 140px;
+    background-color: rgb(47, 160, 75);
+    color: white;
+    border: none;
+    padding: 3px 3px;
+    cursor: pointer;
+}
+
+#copyButton:hover {
+    background-color: rgb(36, 107, 56);
+}
